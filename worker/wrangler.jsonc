@@ -22,7 +22,10 @@
   ],
 
   "vars": {
-    "MEMBERSHIP": "on"
+  "MEMBERSHIP": "off",
+  "DIRECTORY": "off",
+  "SELFHOST_MAX_MEMBERS": "100"
+}
     // "CREATE_PASSWORD": "",         // self-host: require this password to create a room (only when MEMBERSHIP=off)
     // "SELFHOST_MAX_MEMBERS": "100", // self-host member cap
     // "DIRECTORY": "on",             // "off" drops GET /v1/rooms and every directory push
