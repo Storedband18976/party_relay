@@ -7,7 +7,6 @@
 
   // Maintainer: bind the custom domain once the zone is on this account.
   // Either add it in the dashboard (Workers > Settings > Domains & Routes), or uncomment:
-  
 
   "durable_objects": {
     "bindings": [
